@@ -1,0 +1,306 @@
+* {
+    margin: 0px;
+    box-sizing: border-box;
+
+
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+   background-color: rgb(124, 161, 61);
+    
+    box-shadow: 0px 1px 5px rgb(5, 5, 5);
+}
+
+.brand {
+    text-decoration: none;
+    color: wheat;
+    font-size: 20px;
+}
+
+.brandname {
+    margin-left: 20px;
+
+    font-size: 20px;
+    font-family: cursive;
+    
+}
+
+.navlinks {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    font-size: 20px;
+    
+    
+}
+
+.link {
+    color: white;
+    text-decoration: none;
+    transition: 2s;
+}
+
+.link:hover {
+   color: goldenrod;
+}
+
+#check {
+    display: none;
+}
+
+.icons {
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 1%;
+    display: none;
+    color: white;
+}
+.hero {
+    display: flex;
+    padding: 160px 5%;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    background-image:
+       
+        url("./images/heroimage.avif");
+        
+        object-fit: cover;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    
+}
+
+.herotext {
+    flex: 1;
+    animation: FadeIn 2s ease;
+    color: white;
+    
+}
+
+.herotitle {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+
+.heropara {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.herobutton {
+    padding: 15px;
+       background-color: rgb(124, 161, 61);
+
+    color: white;
+    border: none;
+    border-radius: 30px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+.herobutton:hover {
+    background-color: goldenrod;
+    transform: scale(1.2);
+}
+
+
+.products {
+    padding: 3px 8% 50px 8%;
+    text-align: center;
+}
+
+.producthead {
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+.productContainer {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgb(0, 0, 0.5);
+}
+
+.card:hover {
+    transform: translateY(-30px);
+}
+
+.cardimage {
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.productName,
+.price {
+    margin: 20px 0px;
+
+}
+.banner{
+margin: 0px 8% 50px 8%;
+padding: 0px 40px;
+height: 300px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-image:  url(./images/aboutimage.avif);
+background-size: cover;
+background-position: bottom;
+height: 600px;
+}
+.abouthead{
+    margin-top: -40px;
+    font-size: 40px;
+    color: white;
+}
+.aboutpara{
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: white;
+}
+.contact{
+    height: 200px;
+    justify-content: space-between;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0px 10px;
+}
+.contacthead{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.contactphn{margin-bottom: 10px;
+
+}
+.contactmail{
+    margin-bottom: 10px;
+}
+
+
+
+
+.footer{
+    text-align: center;
+    
+    background-color:rgb(124, 161, 61);
+    padding: 10px; 
+    color: white;
+}
+
+.iconsfoot{
+    margin-top:10px ;
+}
+.join{
+    margin-bottom: 10px;
+}
+.joinbutton{
+    background-color:rgb(124, 161, 61);
+    color: white;
+    
+}
+.joinbutton:hover{
+    color: gold;
+}
+
+.highlight{
+    font-family: cursive;
+}
+
+/* Responsive */
+
+
+@keyframes FadeIn{
+    0%{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+        100%{
+        opacity: 1;
+        transform: translateY(0px);
+        
+    }
+}
+
+@media (max-width:768px) {
+    .brand {
+        font-size: 15px;
+    }
+
+    .icons {
+        display: flex;
+    }
+
+    #check:checked~.icons #menuicon {
+        display: none;
+
+    }
+
+    #check:checked~.icons #cancelicon {
+        display: flex;
+    }
+
+    #cancelicon {
+        display: none;
+    }
+
+    .navlinks {
+        position: absolute;
+        width: 100%;
+        top: 8%;
+        left: 0%;
+        display: none;
+        background-color:rgb(27, 41, 2);
+        backdrop-filter: blur(25px);
+        cursor: pointer;
+    }
+
+    #check:checked~.navlinks {
+        display: block;
+        height: fit-content;
+    }
+
+    .links {
+        margin: 1.2rem 0px;
+        text-align: center;
+    }
+
+    .link {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        border-bottom: 1px solid rgba(244, 248, 7, 0.15);
+    }
+     .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .herotitle {
+        font-size: 35px;
+    }
+}
